@@ -257,5 +257,34 @@
       <p class="pie__legal">© 2026 VisualMedia · Equipo 3 · Caso simulado con fines académicos; marcas y eventos son ficticios. Tipografías Montserrat e Inter bajo licencia SIL Open Font License. Ilustraciones y piezas: elaboración propia del equipo.</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var enlaces = document.querySelectorAll('.nav__lista a');
+      var secciones = [];
+      enlaces.forEach(function (a) {
+        var s = document.getElementById(a.getAttribute('href').split('#')[1]);
+        if (s) secciones.push({ enlace: a, seccion: s });
+      });
+      var barra = document.querySelector('header');
+      function marcar() {
+        var limite = (barra ? barra.offsetHeight : 0) + 120;
+        var actual = secciones[0];
+        secciones.forEach(function (item) {
+          if (item.seccion.getBoundingClientRect().top <= limite) actual = item;
+        });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+          actual = secciones[secciones.length - 1];
+        }
+        secciones.forEach(function (item) {
+          if (item === actual) item.enlace.setAttribute('aria-current', 'page');
+          else item.enlace.removeAttribute('aria-current');
+        });
+      }
+      window.addEventListener('scroll', marcar, { passive: true });
+      window.addEventListener('resize', marcar);
+      window.addEventListener('hashchange', marcar);
+      marcar();
+    })();
+  </script>
 </body>
 </html>
