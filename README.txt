@@ -6,13 +6,13 @@
 
 INTEGRANTES Y RESPONSABILIDADES
 ---------------------------------------------------------------------
-- Olman Elias Martinez Muñoz ...... Dirección de arte, identidad visual,
+- Olman Elias Martínez Muñoz ...... Dirección de arte, identidad visual,
                                      desarrollo HTML/CSS, Proyecto 1
 - Maria Marcela Cortes Lopez ...... Fotomontaje, optimización de
                                      imágenes, Proyecto 2
-- Fredy Daniel Ordoñez Mendez ..... Diseño para redes, pruebas técnicas,
+- Victor Manuel Mendoza Molina .... Diseño para redes, pruebas técnicas,
                                      evaluación visual, Proyecto 3
-- David Antonio Martínez Carcamo .. Guion y storyboard, presentación de
+- Osman Gabriel Mairena Rodriguez . Guion y storyboard, presentación de
                                      defensa, Proyecto 4
 
 CÓMO ABRIR EL SITIO
